@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Post Treematic</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+    #game-container canvas { display: block; }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+  <script src="js/EnvironmentObjects.js"></script>
+  <script src="js/ParallaxManager.js"></script>
+  <script src="js/LevelBuilder.js"></script>
+  <script src="js/Player.js"></script>
+  <script src="js/Camera.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
